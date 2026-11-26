@@ -30,3 +30,9 @@ Si una línea base resulta incorrecta, se crea una nueva versión y se documenta
 
 Contraseñas, claves, la SECRET_KEY de Django, datos personales de usuarios ni la base de datos real.
 Lo que no deba subirse se anota en referencias-externas.md.
+
+## Convención de ramas y commits
+
+- Ramas: `tipo/descripcion-corta`, por ejemplo `docs/convencion-ramas-commits`. Tipos: docs, fix, feat, chore.
+- Commits: `tipo: descripción (#n)`, donde n es el número del issue.
+- Todo cambio entra por solicitud de incorporación (PR) con un revisor distinto del autor.
