@@ -35,4 +35,4 @@ Lo que no deba subirse se anota en referencias-externas.md.
 
 - Ramas: `tipo/descripcion-corta`, por ejemplo `docs/convencion-ramas-commits`. Tipos: docs, fix, feat, chore.
 - Commits: `tipo: descripción (#n)`, donde n es el número del issue.
-- Todo cambio entra por solicitud de incorporación (PR) con un revisor distinto del autor.
+- Todo cambio entra por solicitud de incorporación (PR) y lo revisa un integrante distinto del autor antes de fusionarse.
